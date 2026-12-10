@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-canvas: #f8f9fa;
+  --bg-panel: #ffffff;
+  --bg-elevated: #f1f3f5;
+  --bg-hover: #e9ecef;
+  --border-subtle: #dee2e6;
+  --border-strong: #adb5bd;
+  --text-primary: #111827;
+  --text-secondary: #4b5563;
+  --text-muted: #6b7280;
+  --accent-bg: #18181b;
+  --accent-fg: #ffffff;
+  --code-bg: #f3f4f6;
+  --code-fg: #111827;
+}
+
+.dark {
+  --bg-canvas: #0b0b0e;
+  --bg-panel: #121216;
+  --bg-elevated: #1e1e24;
+  --bg-hover: #26262e;
+  --border-subtle: #2e2e38;
+  --border-strong: #464655;
+  --text-primary: #f4f4f5;
+  --text-secondary: #b4b4c0;
+  --text-muted: #8a8a99;
+  --accent-bg: #f4f4f5;
+  --accent-fg: #09090b;
+  --code-bg: #16161b;
+  --code-fg: #e4e4e7;
+}
+
+html,
+body {
+  height: 100%;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code,
+pre,
+.font-mono {
+  font-family: 'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(140, 140, 160, 0.35) transparent;
+}
